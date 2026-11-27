@@ -1,8 +1,8 @@
 <h1 align="center">Théo Payet</h1>
 
 <p align="center">
-  CEO & founder de <a href="https://brainbeanstudio.fr/">Brain Bean Studio</a><br>
-  Développeur fullstack · Cloud & VR
+  Développeur fullstack Java Spring Boot / Angular · Référent dev chez Enedis (alternance)<br>
+  Fondateur de <a href="https://brainbeanstudio.fr/">Brain Bean Studio</a>
 </p>
 
 <p align="center">
@@ -15,40 +15,40 @@
   <img src="https://img.shields.io/badge/Freelance-disponible-success?style=flat-square" />
 </p>
 
+## Parcours
+- Alternance chez Enedis depuis sept. 2023 : concepteur développeur fullstack, référent dev du pôle numérique et d'Enedis Lab, référent VR
+
 ## À propos
 - Brain Bean Studio : logiciels sur mesure (web, desktop, mobile)
 - Master Expert en Architecture et Développement Logiciel (en cours)
 - Domaines : fullstack, infrastructure cloud, contenus VR
 
-## Parcours
-- Alternance chez Enedis : lead dev et référent technique de l'équipe digitale, référent VR
+## Career
+- Apprenticeship at Enedis since Sept. 2023: fullstack developer, dev referent of the digital unit and Enedis Lab, VR referent
 
 ## About
 - Brain Bean Studio: custom software (web, desktop, mobile)
 - Master's in Software Architecture & Development (in progress)
 - Fields: fullstack, cloud infrastructure, VR content, Power BI / Power Apps
 
-## Career
-- Apprenticeship at Enedis: lead developer and technical referent of the digital team, VR referent
-
 ## Stack
 
 **Langages / Languages**
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 
 **Frameworks**
 
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 **Données / Data**
 
