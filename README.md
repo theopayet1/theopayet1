@@ -66,3 +66,4 @@
 - [brain_bean](https://github.com/theopayet1/brain_bean) : documentation
 - [watchtower](https://github.com/theopayet1/watchtower) : veille automatisée RSS + Hacker News, résumés par Claude, digest quotidien par email
 - [tp_evalKotlin_D2_P1](https://github.com/theopayet1/tp_evalKotlin_D2_P1) : application Android en Kotlin
+- [VRPush](https://github.com/theopayet1/VRPush) : injecte des scénarios VR Speedernet Sphère dans des casques HTC Vive Focus Plus, hors ligne, en un clic
